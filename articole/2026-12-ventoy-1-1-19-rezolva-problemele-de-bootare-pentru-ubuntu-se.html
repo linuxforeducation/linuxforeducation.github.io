@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ventoy 1.1.19 rezolvă problemele de bootare pentru Ubuntu Server, NixOS și CoreOS · Linux for Education</title>
+<meta name="description" content="Ventoy 1.1.19 , cea mai nouă versiune a popularului utilitar open-source pentru crearea stick-urilor USB multiboot , a fost lansată cu o serie de remedieri esențiale pentru compatibilitatea cu distribuțiile…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f6b4f'/%3E%3Cpath d='M8 10l6 6-6 6M16 22h8' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#continut">Sari la conținut</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="logo" aria-hidden="true">&gt;_</span><span>Linux for Education</span></a>
+    <div class="social"><a href="https://www.facebook.com/linux.for.education" target="_blank" rel="me noopener">Facebook</a><a href="https://mstdn.ro/@linuxwebzine" target="_blank" rel="me noopener">Mastodon</a></div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="meniu">Meniu</button>
+  </div>
+  <nav id="meniu" class="site-nav" aria-label="Etichete"><div class="wrap nav-in"><a href="../index.html">Acasă</a><a href="../stiri.html">Știri</a><a href="../software.html" aria-current="page">Software</a><a href="../linux-distro.html">Linux Distro</a><a href="../open-source-news.html">Open Source News</a><a href="../games.html">Games</a><a href="../recenzie.html">Recenzie</a><a href="../newsletter.html">Newsletter</a><a href="../office.html">Office</a><div class="dd"><a class="dd-top" href="../tutoriale.html">Tutoriale <span aria-hidden="true">▾</span></a><div class="dd-menu"><a href="../linux.html">Linux</a><a href="../debian.html">Debian</a><a href="../linux-mint.html">Linux Mint</a><a href="../arch-linux.html">Arch Linux</a></div></div><div class="dd"><a class="dd-top" href="../cursuri.html">Cursuri <span aria-hidden="true">▾</span></a><div class="dd-menu"><a href="../inkscape.html">Inkscape</a><a href="../scilab.html">Scilab</a><a href="../smath.html">SMath</a><a href="../libreoffice-calc.html">LibreOffice Calc</a><a href="../libreoffice-writer.html">LibreOffice Writer</a><a href="../libreoffice-impress.html">LibreOffice Impress</a><a href="../libreoffice-math.html">LibreOffice Math</a><a href="../libreoffice-draw.html">LibreOffice Draw</a><a href="../libreoffice-base.html">LibreOffice Base</a></div></div></div></nav>
+</header>
+<main id="continut" class="wrap">
+<article class="single">
+<header class="page-head">
+  <div class="meta"><time datetime="2026-12-08">8 decembrie 2026</time><a class="chip" href="../software.html">Software</a></div>
+  <h1>Ventoy 1.1.19 rezolvă problemele de bootare pentru Ubuntu Server, NixOS și CoreOS</h1>
+</header>
+<div class="prose">
+<p><img src="../imagini/ventoy-1-1-19-bootare-mxeoljwk.png" alt="" loading="lazy" decoding="async"></p><p><b>Ventoy 1.1.19</b>, cea mai nouă versiune a popularului utilitar open-source pentru crearea stick-urilor USB <i>multiboot</i>, a fost lansată cu o serie de remedieri esențiale pentru compatibilitatea cu distribuțiile <b>Linux</b>. Noul release elimină erori de detectare a stocării în timpul instalării <b>Ubuntu Server</b>, corectează eșecurile de pornire pe <b>NixOS</b> și <b>CoreOS</b> și repară o regresie din modul <b>GRUB2</b>.</p><h3>Remedieri pentru bootarea și instalarea distribuțiilor Linux</h3><p>Principalele schimbări din <b>Ventoy 1.1.19</b> vizează scenarii concrete în care mediile de instalare Linux întâmpinau blocaje la pornire:</p><div class="tw"><table><thead><tr><td><strong>Distribuție / Mod</strong></td><td><strong>Problema rezolvată în Ventoy 1.1.19</strong></td></tr></thead><tbody><tr><td><b>Ubuntu Server (22.04, 24.04 și 26.04 LTS)</b></td><td>Corectează o eroare de detectare a dispozitivelor de stocare care putea bloca procesul de instalare atunci când imaginea ISO era pornită prin Ventoy</td></tr><tr><td><b>NixOS 26.05 și versiunile ulterioare</b></td><td>Rezolvă eșecurile de bootare ale imaginilor recente NixOS</td></tr><tr><td><b>CoreOS (ultima versiune)</b></td><td>Remediază o problemă de compatibilitate la pornire</td></tr><tr><td><b>Modul GRUB2</b></td><td>Repară o regresie introdusă în versiunea anterioară <b>Ventoy 1.1.18</b></td></tr></tbody></table></div><h3>Îmbunătățiri pentru scripturile Linux și VentoyPlugson</h3><p>Pe lângă compatibilitatea cu imaginile ISO, actualizarea aduce și ajustări interne pentru administrarea unităților USB pe sistemele Linux:</p><ul><li><p><b>Sincronizare mai sigură a datelor:</b> rezolvă o problemă de sincronizare a datelor în scriptul de instalare <code>Ventoy2Disk.sh</code> pe Linux.</p></li><li><p><b>Curățare automată udev:</b> adaugă un serviciu dedicat pentru curățarea fișierelor de reguli <code>VentoyPart udev</code> rămase pe sistem.</p></li><li><p><b>Validare mai bună în VentoyPlugson:</b> utilitarul web de configurare a pluginurilor validează corect setările pentru pluginul de înlocuire a configurației (<i>configuration replacement plugin</i>).</p></li></ul><h3>Disponibilitate și actualizare fără pierderea fișierelor</h3><p><b>Ventoy 1.1.19</b> este disponibil pentru <b>Linux</b> și <b>Windows</b>, precum și sub formă de imagine <b>Live CD ISO</b> bootabilă. Utilizatorii care folosesc deja Ventoy își pot actualiza stick-urile USB direct la noua versiune <b>fără a pierde imaginile ISO</b> stocate deja pe unitate.</p><h3>Concluzie</h3><p><b>Ventoy 1.1.19</b> este o actualizare de mentenanță foarte utilă pentru administratorii de sistem și pasionații care testează frecvent distribuții Linux, asigurând o instalare fără erori pentru edițiile LTS <b>Ubuntu Server</b> și compatibilitate deplină cu versiunile recente de <b>NixOS</b> și <b>CoreOS</b>.</p>
+</div>
+</article>
+<nav class="pn" aria-label="Alte articole"><a href="../articole/2026-12-strax-prezentarea-proiectului.html"><small>← Mai nou</small>Strax: prezentarea proiectului</a><a class="r" href="../articole/2026-12-mabox-linux-26-11-se-lanseaza-cu-linux-kernel-7-3-un-ecran-d.html"><small>Mai vechi →</small>Mabox Linux 26.11 se lansează cu Linux kernel 7.3, un ecran de bun venit redesenat și depozit dedicat pentru ArtCraft Suite</a></nav>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <p><strong>Linux for Education</strong> — Învățăm Linux. Dezvoltăm competențe digitale. Construim încredere.</p>
+  <p>Urmărește-ne: <a href="https://www.facebook.com/linux.for.education" target="_blank" rel="me noopener">Facebook</a> · <a href="https://mstdn.ro/@linuxwebzine" target="_blank" rel="me noopener">Mastodon</a></p>
+</div></footer>
+<script src="../assets/site.js" defer></script>
+<script data-goatcounter="https://linuxforeducation.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
