@@ -22,10 +22,27 @@
 <header class="page-head">
   <p class="eyebrow">Etichetă</p>
   <h1>Games</h1>
-  <p class="lead">4 articole, de la cel mai nou la cel mai vechi. Apasă pe un titlu pentru a citi articolul complet.</p>
+  <p class="lead">5 articole, de la cel mai nou la cel mai vechi. Apasă pe un titlu pentru a citi articolul complet.</p>
   <label class="filter"><span>Caută în Games</span><input type="search" id="filtru" placeholder="Filtrează după titlu sau text…" autocomplete="off"></label>
 </header>
 <div class="posts" id="lista">
+<article class="post" id="2026-12-fortnite-ajunge-in-sfarsit-pe-linux-datorita-easy-anti-cheat">
+<details>
+<summary>
+  <img class="pt" src="imagini/025kppupx9nsgbuc1pbfyai-1-fit-lim-size-1600x900-v1576460446-mxekduos.webp" alt="" loading="lazy" decoding="async">
+  <span class="ps">
+    <span class="meta"><time datetime="2026-12-08">8 decembrie 2026</time></span>
+    <span class="pt-title" role="heading" aria-level="2">Fortnite ajunge în sfârșit pe Linux datorită Easy Anti-Cheat v2 — însă doar cu securitate strictă la nivel de sistem</span>
+    <span class="excerpt">Fortnite poate rula în sfârșit pe Linux (în stadiu beta, prin Proton ), după ce Epic Games a introdus Easy Anti-Cheat (EAC) v2 . Schimbarea marchează un moment important pentru gamingul pe Linux, deoarece…</span>
+    <span class="more">Citește articolul</span>
+  </span>
+</summary>
+<div class="prose">
+<p><b><img src="imagini/025kppupx9nsgbuc1pbfyai-1-fit-lim-size-1600x900-v1576460446-mxekduos.webp" alt="" loading="lazy" decoding="async"></b></p><p><b>Fortnite</b> poate rula în sfârșit pe <b>Linux</b> (în stadiu beta, prin <b>Proton</b>), după ce Epic Games a introdus <b>Easy Anti-Cheat (EAC) v2</b>. Schimbarea marchează un moment important pentru gamingul pe Linux, deoarece elimină unul dintre cele mai vechi obstacole legate de jocurile multiplayer competitive cu sisteme anti-cheat stricte, însă vine la pachet cu o arhitectură complet diferită și cerințe ridicate de securitate a sistemului.</p><h3>Cum funcționează Easy Anti-Cheat v2 pe Linux</h3><p>Spre deosebire de abordarea clasică de pe Windows — unde sistemele anti-cheat rulează adesea ca drivere separate în kernel — <b>Easy Anti-Cheat v2 pentru Linux</b> evită instalarea unui modul propriu la nivel de kernel:</p><ul><li><p><b>Folosește mecanismele native ale kernelului:</b> se sprijină pe funcționalitățile de securitate deja integrate în Linux.</p></li><li><p><b>Programe eBPF:</b> monitorizează comportamentul și integritatea sistemului prin hook-uri <b>eBPF</b> fără a încărca un driver separat.</p></li><li><p><b>Serviciu systemd la cerere:</b> rulează printr-un serviciu <b>systemd</b> activat doar pe durata sesiunii de joc protejate și oprit la închiderea jocului.</p></li></ul><h3>Cerințe de securitate și opțiuni de configurare</h3><p>Pentru ca sistemul să fie considerat de încredere în sesiunea de joc, sunt obligatorii mai multe măsuri de verificare a integrității:</p><div class="tw"><table><thead><tr><td><strong>Cerință</strong></td><td><strong>Rolul în EAC v2</strong></td></tr></thead><tbody><tr><td><b>Secure Boot</b></td><td>Activ, cu chei de semnare recunoscute de Epic Games</td></tr><tr><td><b>TPM 2.0 &amp; Measured Boot</b></td><td>Verifică starea de pornire și integritatea platformei</td></tr><tr><td><b>Kernel și module semnate</b></td><td>Blochează încărcarea codului de kernel nesemnat</td></tr><tr><td><b>Kernel lockdown (<i>integrity</i>)</b></td><td>Limitează modificările periculoase ale kernelului din spațiul utilizator</td></tr><tr><td><b>IOMMU</b></td><td>Activ pe dispozitivele non-handheld, cu <i>passthrough</i> dezactivat</td></tr><tr><td><b>kexec dezactivat &amp; BPF LSM activ</b></td><td>Împiedică ocolirea lanțului de boot și activează filtrarea BPF</td></tr></tbody></table></div><p>Utilizatorii care preferă să păstreze un sistem mai flexibil în utilizarea zilnică nu trebuie să sacrifice restul fluxului de lucru: se poate folosi o <b>intrare de boot separată</b> configurată special pentru sesiunile de gaming protejate.</p><h3>Distribuții testate și limitările actuale</h3><ul><li><p><b>Distribuții testate:</b> Epic a validat funcționarea pe <b>Bazzite</b>, <b>CachyOS</b>, <b>Fedora</b>, <b>Omarchy</b> și <b>Ubuntu</b>, cu contribuții și atenție din partea comunității și întreținătorilor <b>Nobara</b>. Alte distribuții pot rula jocul dacă respectă cerințele de securitate și au semnarea/kernelul configurate corect.</p></li><li><p><b>Steam Deck și Steam Machine:</b> Nu sunt suportate deocamdată, din cauza lipsei suportului <b>Secure Boot</b> în BIOS și a modului de semnare SteamOS necesar pentru EAC v2, responsabilitatea adaptării fiind legată de pașii pe care îi va face Valve.</p></li><li><p><b>Competiții:</b> Meciurile și turneele competitive cer niveluri suplimentare de integritate care încă nu sunt disponibile pe Linux.</p></li></ul><h3>Ce înseamnă această lansare pentru jucătorii de Linux</h3><p>Trecerea la <b>EAC v2</b> arată că protecția anti-cheat modernă pe Linux este fezabilă tehnic fără a impune un driver terț permanent în kernel, dar cere o aliniere atentă între distribuție, BIOS/UEFI și semnarea pachetelor. Pentru jucătorii de desktop care își configurează corect sistemul, bariera istorică a devenit mult mai mică; pentru utilizatorii de dispozitive portabile precum Steam Deck, așteptarea continuă.</p>
+</div>
+<p class="post-foot"><a class="chip" href="software.html">Software</a><a class="chip" href="games.html">Games</a><a href="articole/2026-12-fortnite-ajunge-in-sfarsit-pe-linux-datorita-easy-anti-cheat.html">Pagina articolului</a></p>
+</details>
+</article>
 <article class="post" id="2026-11-debian-infiinteaza-o-echipa-dedicata-hardware-ului-de-gaming">
 <details>
 <summary>
@@ -109,5 +126,6 @@ flatpak run io.github.CoderDayton.nightcap
   <p>Urmărește-ne: <a href="https://www.facebook.com/linux.for.education" target="_blank" rel="me noopener">Facebook</a> · <a href="https://mstdn.ro/@linuxwebzine" target="_blank" rel="me noopener">Mastodon</a></p>
 </div></footer>
 <script src="assets/site.js" defer></script>
+<script data-goatcounter="https://linuxforeducation.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
